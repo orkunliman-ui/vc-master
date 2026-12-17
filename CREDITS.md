@@ -24,7 +24,6 @@ Les textes complets sont dans `licences/` ou dans le dossier du skill.
 | `lean-ctx` | `vc-boost` | [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) | Apache-2.0 | licences/yvgude_lean-ctx.txt |
 | `create-skill` | `vc-boost` | Skill maison | Skill maison | — |
 | `find-skills` | `vc-boost` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | MIT | licences/vercel-labs_skills.txt |
-| `self-improving-agent` | `vc-boost` | Skill maison | Skill maison | — |
 | `mcp-builder` | `vc-boost` | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | LICENSE.txt dans le dossier du skill |
 | `frontend-design` | `vc-frontend` | Skill maison | Skill maison | — |
 | `screenshot-to-code` | `vc-frontend` | Skill maison | Skill maison | — |
@@ -35,14 +34,8 @@ Les textes complets sont dans `licences/` ou dans le dossier du skill.
 | `vercel-composition-patterns` | `vc-frontend` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | en-tête du SKILL.md |
 | `vercel-react-view-transitions` | `vc-frontend` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT | en-tête du SKILL.md |
 | `hyperframes` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
-| `hyperframes-core` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
-| `hyperframes-animation` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
-| `hyperframes-creative` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
-| `hyperframes-keyframes` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
-| `hyperframes-audio` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `hyperframes-cli` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `hyperframes-registry` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
-| `hyperframes-studio` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `general-video` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `motion-graphics` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `product-launch-video` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
@@ -66,3 +59,7 @@ Les textes complets sont dans `licences/` ou dans le dossier du skill.
 | `twitterapi-io` | `vc-automatisation` | [kaitoInfra/twitterapi-io](https://github.com/kaitoInfra/twitterapi-io) | MIT | LICENSE dans le dossier du skill |
 
 « Skill maison » : écrit ou réécrit pour l'auteur de VC Master.
+
+## Emprunts partiels
+
+- `requesting-code-review/code-reviewer.md` : règles adaptées de [affaan-m/ECC](https://github.com/affaan-m/ECC) (`agents/code-reviewer.md`), MIT, licences/affaan-m_ECC.txt.

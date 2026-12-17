@@ -71,6 +71,22 @@ Si tu es sur le point de :
 - Passage à la tâche suivante
 - Délégation à des sous-agents
 
+## Un contrôle non lancé n'est pas un contrôle réussi
+
+- Un contrôle qui n'a pas tourné se déclare **non lancé**, jamais « 0 problème » ni « OK ».
+- Un zéro, une liste vide ou un code de sortie 0 ne prouvent rien tant que la référence n'est pas vérifiée : le motif trouve-t-il au moins un cas connu ? le fichier lu est-il le bon, et non vide ?
+- La preuve vient de l'état réel et de l'outil réellement utilisé (processus, port, réponse HTTP, fiche du sous-agent), pas de la configuration, des arguments ni du statut qu'un agent annonce.
+- Mise en service ou audit : chaque cible reçoit un état parmi quatre, écrit tel quel. Aucune ligne sans état.
+
+| État | Ce qu'il veut dire |
+|---|---|
+| `VÉRIFIÉ` | commande lancée, sortie lue, conforme |
+| `ÉCHEC` | commande lancée, sortie jointe |
+| `NON LANCÉ` | pas exécuté, avec la raison |
+| `SANS OBJET` | ne s'applique pas à cette cible, avec la raison |
+
+- Un balayage de secrets rend `fichier:ligne` et le nom de la règle, jamais la valeur trouvée.
+
 ## En résumé
 
 **Lancer la commande. Lire la sortie. ENSUITE affirmer le résultat.**

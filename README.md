@@ -1,6 +1,6 @@
 # VC Master
 
-59 skills Claude Code triés en 7 sections. Chaque section est un plugin :
+52 skills Claude Code triés en 7 sections. Chaque section est un plugin :
 tu installes seulement ce qui t'intéresse.
 
 ## Installer
@@ -52,7 +52,7 @@ Réfléchir, planifier, coder, déboguer, vérifier et trancher comme une équip
 | `subagent-driven-development` | Exécuter un plan tâche par tâche avec des sous-agents, revue entre chaque. | [obra/superpowers](https://github.com/obra/superpowers) |
 | `using-git-worktrees` | Travailler isolé sur une branche avec git worktree. | [obra/superpowers](https://github.com/obra/superpowers) |
 
-### Booster Claude Code — `vc-boost` (11)
+### Booster Claude Code — `vc-boost` (10)
 
 Moins de tokens, plus d'autonomie, et fabriquer ses propres skills.
 
@@ -67,7 +67,6 @@ Moins de tokens, plus d'autonomie, et fabriquer ses propres skills.
 | `lean-ctx` | Mode d'emploi du serveur MCP lean-ctx (lectures et commandes compressées). | [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx) |
 | `create-skill` | Usine à skills : conçoit, écrit, teste et améliore un skill. | Skill maison |
 | `find-skills` | Trouve et installe un skill existant pour un besoin. | [vercel-labs/skills](https://github.com/vercel-labs/skills) |
-| `self-improving-agent` | Fait apprendre Claude de ses erreurs d'une session à l'autre. | Skill maison |
 | `mcp-builder` | Construire un serveur MCP propre (Python ou TypeScript). | [anthropics/skills](https://github.com/anthropics/skills) |
 
 ### Frontend & design — `vc-frontend` (8)
@@ -85,21 +84,15 @@ Sites et interfaces au niveau des meilleurs studios.
 | `vercel-composition-patterns` | Patterns de composition React qui tiennent à l'échelle. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `vercel-react-view-transitions` | Transitions de page fluides avec l'API View Transitions. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
-### Vidéo & motion design — `vc-video` (15)
+### Vidéo & motion design — `vc-video` (9)
 
 Vidéos promo, motion design et prompts de génération vidéo IA.
 
 | Skill | À quoi ça sert | Source |
 |---|---|---|
 | `hyperframes` | Point d'entrée : toute vidéo, animation ou motion graphic en HTML (HyperFrames). | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| `hyperframes-core` | Structure d'une composition : pistes, timing, clips. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| `hyperframes-animation` | Toute l'animation : GSAP, Lottie, Three.js, transitions, effets de texte. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| `hyperframes-creative` | Direction créative et références visuelles. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| `hyperframes-keyframes` | Keyframes et courbes d'animation. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| `hyperframes-audio` | Mixage : fondus, ducking, effets, automation. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `hyperframes-cli` | La CLI HyperFrames : aperçu, contrôle, rendu local ou cloud. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `hyperframes-registry` | Catalogue de blocs et composants réutilisables. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
-| `hyperframes-studio` | Le studio d'édition HyperFrames. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `general-video` | Composition libre : reels, montages, title cards, pièces longues. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `motion-graphics` | Motion design court sans narration, titres animés. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `product-launch-video` | Vidéo de lancement produit. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |

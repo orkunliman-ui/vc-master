@@ -9,8 +9,6 @@ description: >
   SQL injection / CSRF", "check my headers", "pentest my site", "is my site
   secure", "check my dependencies for CVEs", or any mention of OWASP,
   security misconfigurations, exposed secrets, or authentication weaknesses.
-  Always use this skill when security is the primary concern — even if the
-  user only asks a single security question, consult this skill first.
 ---
 
 # 🔐 Security Audit Skill

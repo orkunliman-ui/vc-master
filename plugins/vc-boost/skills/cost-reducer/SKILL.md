@@ -29,7 +29,7 @@ Total Cost = (Input Tokens × Input Price) + (Output Tokens × Output Price)
 Input Tokens  = System prompt + Conversation history + Context files + User message
 Output Tokens = Model's response
 
-Cache Hit     = Input tokens served from cache at ~10% of full price
+Cache Hit     = Input tokens served from cache at ~5–10% of full price (0.05× on Opus/Sonnet 5.5, 0.1× on Haiku 5.5)
 Cache Miss    = Full input token price charged
 ```
 
@@ -37,15 +37,17 @@ Cache Miss    = Full input token price charged
 
 ---
 
-## 📊 Model Pricing (2025)
+## 📊 Model Pricing (17/12/2026, source : https://platform.claude.com/docs/en/about-claude/pricing)
 
-| Model | Input $/MTok | Output $/MTok | Cache Read |
-|-------|--------------|---------------|------------|
-| claude-opus-4-5 | $15.00 | $75.00 | $1.50 |
-| claude-sonnet-4-5 | $3.00 | $15.00 | $0.30 |
-| claude-haiku-4-5 | $0.80 | $4.00 | $0.08 |
+| Model | Input $/MTok | Output $/MTok | Cache Read $/MTok |
+|-------|--------------|---------------|-------------------|
+| claude-opus-5-5 | $4 | $20 | $0.20 |
+| claude-sonnet-5-5 | $2 | $10 | $0.10 |
+| claude-haiku-5-5 (prompt ≤ 100k tokens) | $0.10 | $0.50 | $0.01 |
 
-**Ratio Haiku vs Opus: ~90× cheaper on input**
+Haiku 5.5 coûte plus cher au-delà de 100 000 tokens de prompt : voir la page des prix.
+
+**Ratio Haiku vs Opus : ~40× cheaper on input**
 
 ---
 
@@ -55,7 +57,7 @@ Cache Miss    = Full input token price charged
 
 | Use Case | Best Model | Why |
 |---|---|---|
-| Simple Q&A, classification, extraction | **Haiku** | 90% cheaper, fast |
+| Simple Q&A, classification, extraction | **Haiku** | ~95% cheaper than Sonnet, fast |
 | Code generation, summarization | **Sonnet** | Best cost/quality |
 | Complex reasoning, architecture | **Opus** | Only when needed |
 | Routing / triage decisions | **Haiku** | Cheap classifier |
@@ -65,9 +67,9 @@ Cache Miss    = Full input token price charged
 
 ```python
 async def two_stage_completion(user_input: str) -> str:
-    # Stage 1: Haiku decides complexity (~$0.0001)
+    # Stage 1: Haiku decides complexity (a fraction of a cent)
     triage_response = await client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model="claude-haiku-5-5",
         max_tokens=10,
         messages=[{
             "role": "user",
@@ -79,11 +81,11 @@ Task: {user_input[:200]}"""
 
     # Stage 2: Route to right model
     model_map = {
-        "SIMPLE":  "claude-haiku-4-5-20251001",
-        "MEDIUM":  "claude-sonnet-4-6",
-        "COMPLEX": "claude-opus-4-6",
+        "SIMPLE":  "claude-haiku-5-5",
+        "MEDIUM":  "claude-sonnet-5-5",
+        "COMPLEX": "claude-opus-5-5",
     }
-    model = model_map.get(complexity, "claude-sonnet-4-6")
+    model = model_map.get(complexity, "claude-sonnet-5-5")
 
     response = await client.messages.create(
         model=model,
@@ -143,7 +145,7 @@ Savings: ~30 tokens → ~3 tokens
 
 ```python
 response = client.messages.create(
-    model="claude-sonnet-4-6",
+    model="claude-sonnet-5-5",
     max_tokens=1024,
     system=[
         {
@@ -165,10 +167,10 @@ response = client.messages.create(
 ### The Problem: Quadratic Cost Growth
 
 ```
-Turn 1:   100 tokens  → $0.0003
-Turn 10:  1,000 tokens → $0.003
-Turn 50:  5,000 tokens → $0.015
-Turn 100: 10,000 tokens → $0.030 ← 100× more than turn 1
+Turn 1:   100 tokens  → $0.0002   (input, Sonnet 5.5 at $2/MTok)
+Turn 10:  1,000 tokens → $0.002
+Turn 50:  5,000 tokens → $0.01
+Turn 100: 10,000 tokens → $0.02  ← 100× more than turn 1
 ```
 
 ### Strategy 1: Rolling Window
@@ -195,7 +197,7 @@ def compress_history(messages, keep_last_n=4):
     # Compress with Haiku (cheap)
     history_text = "\n".join(f"{m['role']}: {m['content']}" for m in to_compress)
     summary = client.messages.create(
-        model="claude-haiku-4-5-20251001",
+        model="claude-haiku-5-5",
         max_tokens=300,
         messages=[{
             "role": "user",
@@ -221,7 +223,7 @@ batch_requests = [
     {
         "custom_id": f"doc_{i}",
         "params": {
-            "model": "claude-haiku-4-5-20251001",
+            "model": "claude-haiku-5-5",
             "max_tokens": 1024,
             "messages": [{"role": "user", "content": prompt}]
         }
@@ -296,7 +298,7 @@ class CostGuardedAgent:
 ## 🏆 Quick Wins Checklist
 
 ### Immediate (today)
-- [ ] Switch simple tasks to Haiku — 90% cheaper
+- [ ] Switch simple tasks to Haiku — ~95% cheaper than Sonnet
 - [ ] Add `cache_control` to system prompt — 90% off repeated inputs
 - [ ] Set `max_tokens` precisely — never 4096 when 200 suffices
 - [ ] Enable Batch API for non-realtime — 50% off
@@ -326,7 +328,7 @@ class CostGuardedAgent:
 
 ```python
 # 1. Swap to Haiku
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-haiku-5-5"
 
 # 2. Hard-cap tokens
 MAX_TOKENS = 512
