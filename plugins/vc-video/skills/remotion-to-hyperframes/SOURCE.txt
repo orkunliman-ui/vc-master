@@ -1,0 +1,3 @@
+heygen-com/hyperframes (skills/remotion-to-hyperframes, beacon d'usage retire)
+commit 6561fb8
+installe le 2026-12-02 apres audit, a la main, sans auto-update

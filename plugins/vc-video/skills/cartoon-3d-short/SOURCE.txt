@@ -1,0 +1,3 @@
+mromidev/claude-animated-shorts
+commit e3b817b
+installe le 2026-12-02 apres audit, a la main, sans auto-update

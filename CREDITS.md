@@ -41,6 +41,12 @@ Les textes complets sont dans `licences/` ou dans le dossier du skill.
 | `product-launch-video` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `music-to-video` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
 | `media-use` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
+| `slideshow` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
+| `figma` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
+| `remotion-to-hyperframes` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
+| `reverse-any-video` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
+| `style-sampling` | `vc-video` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Apache-2.0 | licences/heygen-com_hyperframes.txt |
+| `cartoon-3d-short` | `vc-video` | [VUXXE/cartoon-3d-short](https://github.com/VUXXE/cartoon-3d-short) | MIT | LICENSE dans le dossier du skill |
 | `higgsfield-ai-prompt-skill` | `vc-video` | [OSideMedia/higgsfield-ai-prompt-skill](https://github.com/OSideMedia/higgsfield-ai-prompt-skill) | MIT | LICENSE dans le dossier du skill |
 | `seo-audit` | `vc-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | MIT | licences/coreyhaines31_marketingskills.txt |
 | `seo-local` | `vc-marketing` | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | MIT | LICENSE.txt dans le dossier du skill |
@@ -54,6 +60,7 @@ Les textes complets sont dans `licences/` ou dans le dossier du skill.
 | `linux-hardening` | `vc-securite` | [bagelhole/devops-security-agent-skills](https://github.com/bagelhole/devops-security-agent-skills) | MIT | licences/bagelhole_devops-security-agent-skills.txt |
 | `analyzing-linux-audit-logs-for-intrusion` | `vc-securite` | [mukul975/anthropic-cybersecurity-skills](https://github.com/mukul975/anthropic-cybersecurity-skills) | Apache-2.0 | LICENSE dans le dossier du skill |
 | `analyzing-web-server-logs-for-intrusion` | `vc-securite` | [mukul975/anthropic-cybersecurity-skills](https://github.com/mukul975/anthropic-cybersecurity-skills) | Apache-2.0 | LICENSE dans le dossier du skill |
+| `security-audit` | `vc-securite` | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | MIT | LICENSE dans le dossier du skill |
 | `n8n` | `vc-automatisation` | Skill maison | Skill maison | — |
 | `google-docs-maton` | `vc-automatisation` | Skill maison | Skill maison | — |
 | `twitterapi-io` | `vc-automatisation` | [kaitoInfra/twitterapi-io](https://github.com/kaitoInfra/twitterapi-io) | MIT | LICENSE dans le dossier du skill |

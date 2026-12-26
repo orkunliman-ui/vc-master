@@ -1,6 +1,6 @@
 # VC Master
 
-52 skills Claude Code triés en 7 sections. Chaque section est un plugin :
+59 skills Claude Code triés en 7 sections. Chaque section est un plugin :
 tu installes seulement ce qui t'intéresse.
 
 ## Installer
@@ -84,7 +84,7 @@ Sites et interfaces au niveau des meilleurs studios.
 | `vercel-composition-patterns` | Patterns de composition React qui tiennent à l'échelle. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 | `vercel-react-view-transitions` | Transitions de page fluides avec l'API View Transitions. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) |
 
-### Vidéo & motion design — `vc-video` (9)
+### Vidéo & motion design — `vc-video` (15)
 
 Vidéos promo, motion design et prompts de génération vidéo IA.
 
@@ -98,6 +98,12 @@ Vidéos promo, motion design et prompts de génération vidéo IA.
 | `product-launch-video` | Vidéo de lancement produit. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `music-to-video` | Vidéo calée sur une musique (beats, primitives de mouvement). | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
 | `media-use` | Trouver ou générer musique, bruitages et voix off. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `slideshow` | Diaporama à présenter en direct : révélations, embranchements, mode présentateur. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `figma` | Amener une maquette Figma dans une vidéo : éléments, couleurs de marque, storyboard. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `remotion-to-hyperframes` | Porter une vidéo Remotion (ou Motion Canvas, Lottie) et la vérifier image par image. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `reverse-any-video` | Reconstruire n'importe quel fichier vidéo en projet éditable. | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `style-sampling` | Nouvel épisode dans un style vidéo éprouvé (explainers, 3D, collage). | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) |
+| `cartoon-3d-short` | Court-métrage vertical d'environ une minute : personnages 2D dans un monde 3D. | [VUXXE/cartoon-3d-short](https://github.com/VUXXE/cartoon-3d-short) |
 | `higgsfield-ai-prompt-skill` | Prompts et choix de modèle pour Higgsfield AI (Kling, Sora, Veo…). | [OSideMedia/higgsfield-ai-prompt-skill](https://github.com/OSideMedia/higgsfield-ai-prompt-skill) |
 
 ### Marketing & SEO — `vc-marketing` (7)
@@ -114,7 +120,7 @@ Vidéos promo, motion design et prompts de génération vidéo IA.
 | `ad-creative` | Génère et décline des textes publicitaires à grande échelle. | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) |
 | `humanizer` | Rend un texte écrit par IA naturel et humain. | Skill maison |
 
-### Sécurité & serveurs — `vc-securite` (5)
+### Sécurité & serveurs — `vc-securite` (6)
 
 Auditer une app web et durcir un serveur Linux.
 
@@ -125,6 +131,7 @@ Auditer une app web et durcir un serveur Linux.
 | `linux-hardening` | Durcissement Linux selon CIS : SSH, utilisateurs, pare-feu. | [bagelhole/devops-security-agent-skills](https://github.com/bagelhole/devops-security-agent-skills) |
 | `analyzing-linux-audit-logs-for-intrusion` | Détecter une intrusion dans les logs auditd. | [mukul975/anthropic-cybersecurity-skills](https://github.com/mukul975/anthropic-cybersecurity-skills) |
 | `analyzing-web-server-logs-for-intrusion` | Détecter les attaques dans les logs Nginx et Apache. | [mukul975/anthropic-cybersecurity-skills](https://github.com/mukul975/anthropic-cybersecurity-skills) |
+| `security-audit` | Revue de sécurité d'un code, d'une API ou d'un service, avec preuves par constat. | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 
 ### Automatisation & intégrations — `vc-automatisation` (3)
 

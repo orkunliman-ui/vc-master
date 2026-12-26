@@ -1,0 +1,3 @@
+cloudflare/security-audit-skill
+commit c1c8a8c
+installe le 2026-12-02 apres audit, a la main, sans auto-update
